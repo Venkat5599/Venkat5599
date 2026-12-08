@@ -1,6 +1,6 @@
-                                        # Venkata Ramana
+# <h1 align="center">Venkata Ramana</h1>
 
-<p align="center">Web3 Developer | DevOps | AI Agents | Backend Engineering | Open Source</p>
+<p align="center">Web3 Developer | DevOps | AI & ML | Agentic Systems | Backend Engineering</p>
 
 ---
 
@@ -8,8 +8,8 @@
 
 | | |
 |---|---|
-| **Focus Areas** | Web3 development, DevOps, agentic systems and backend engineering |
-| **Interests** | Distributed systems, AI agents, automation, infrastructure and scalable architectures |
+| **Focus Areas** | Web3, DevOps, AI & ML, agentic systems and backend engineering |
+| **Interests** | Distributed systems, machine learning, AI agents, automation and scalable architectures |
 | **Engineering Approach** | Building, testing and breaking systems to understand how they work, then turning ideas into reliable, production-ready solutions |
 | **Community** | Open-source contributor, hackathon winner and builder |
 
@@ -23,7 +23,8 @@
 | **Frontend** | React, Next.js, Tailwind CSS, shadcn/ui |
 | **Libraries** | wagmi, viem, ethers.js |
 | **Backend** | Node.js, Express.js, REST APIs, WebSockets, JWT, OAuth |
-| **Agentic Systems** | AI Agents, Agentic Workflows, LLM Integration, Tool Calling, Automation |
+| **AI & ML** | Python, Machine Learning, Deep Learning, LLM Integration, Model Training |
+| **Agentic Systems** | AI Agents, Agentic Workflows, Tool Calling, Multi-Agent Systems, Automation |
 | **Databases** | PostgreSQL, MySQL, Redis |
 | **DevOps & Infrastructure** | Docker, CI/CD, Linux, Nginx, Deployment, Infrastructure Management |
 | **Tools** | Git, Neovim, Bun |
