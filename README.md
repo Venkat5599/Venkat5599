@@ -1,136 +1,52 @@
+# Venkata Ramana
 
-
-
-<h1 align="center">Venkata Ramana</h1>
-<p align="center">Web3 Developer | DevOps | AI | Open Source</p>
+<p align="center">Web3 Developer | DevOps | AI Agents | Backend Engineering | Open Source</p>
 
 ---
 
-## profile
+## Profile
 
-<table>
-<tr>
-<td><strong>Specialization</strong></td>
-<td>On-chain application development and decentralized systems</td>
-</tr>
-<tr>
-<td><strong>Areas of Interest</strong></td>
-<td>MEV-resistant systems, privacy protocols, zero-knowledge architectures</td>
-</tr>
-<tr>
-<td><strong>Approach</strong></td>
-<td>Building production-oriented systems with focus on performance and scalability</td>
-</tr>
-<tr>
-<td><strong>Community</strong></td>
-<td>Active in open source contributions and global hackathons</td>
-</tr>
-</table>
+| | |
+|---|---|
+| **Focus Areas** | Web3 development, DevOps, agentic systems and backend engineering |
+| **Interests** | Distributed systems, AI agents, automation, infrastructure and scalable architectures |
+| **Engineering Approach** | Building, testing and breaking systems to understand how they work, then turning ideas into reliable, production-ready solutions |
+| **Community** | Open-source contributor, hackathon winner and builder |
 
 ---
 
 ## Technical Stack
 
-<table>
-<tr>
-<th>Domain</th>
-<th>Technologies</th>
-</tr>
-<tr>
-<td>Blockchain</td>
-<td>Solidity, Foundry, Hardhat, Solana, Anchor, Rust</td>
-</tr>
-<tr>
-<td>Frontend</td>
-<td>React, Next.js, Tailwind CSS, shadcn/ui</td>
-</tr>
-<tr>
-<td>Libraries</td>
-<td>wagmi, viem, ethers.js</td>
-</tr>
-<tr>
-<td>Backend</td>
-<td>Node.js, Express.js, REST APIs, WebSockets, Authentication (JWT, OAuth)</td>
-</tr>
-<tr>
-<td>Databases</td>
-<td>PostgreSQL, MySQL, Redis</td>
-</tr>
-<tr>
-<td>Infrastructure</td>
-<td>Docker, CI/CD, Linux, Nginx</td>
-</tr>
-<tr>
-<td>Tools</td>
-<td>Git, Neovim, Bun</td>
-</tr>
-</table>
+| Domain | Technologies |
+|---|---|
+| **Web3** | Solidity, Foundry, Hardhat, Solana, Anchor, Rust |
+| **Frontend** | React, Next.js, Tailwind CSS, shadcn/ui |
+| **Libraries** | wagmi, viem, ethers.js |
+| **Backend** | Node.js, Express.js, REST APIs, WebSockets, JWT, OAuth |
+| **Agentic Systems** | AI Agents, Agentic Workflows, LLM Integration, Tool Calling, Automation |
+| **Databases** | PostgreSQL, MySQL, Redis |
+| **DevOps & Infrastructure** | Docker, CI/CD, Linux, Nginx, Deployment, Infrastructure Management |
+| **Tools** | Git, Neovim, Bun |
 
 ---
 
-## global achievements 
+## Global Achievements
 
-<table>
-<tr>
-<th>Program</th>
-<th>Achievement</th>
-<th>Reward</th>
-</tr>
-<tr>
-<td>Cronos x402 Hackathon</td>
-<td>Winner</td>
-<td>3000 USDC</td>
-</tr>
-<tr>
-<td>Polkadot Hackathon</td>
-<td>Winner</td>
-<td>500 USDC</td>
-</tr>
-<tr>
-<td>2x Portaldot Hackathon S1 and S2</td>
-<td>Winner</td>
-<td>500 USDC + 800 USDT</td>
-</tr>
-<tr>
-<td>Superteam Solana Grant</td>
-<td>Grant Recipient</td>
-<td>200 USDG</td>
-</tr>
-<tr>
-  <td>  TrendSpider Hackathon </td>
-  <td>winner</td>
-  <td> 250 USD</td>
-</tr>
-  <tr>
-    <td>
-      SERV Hackathon 02
-    </td>
-    <td>
-      Winner
-    </td>
-    <td>
-      500 USDC
-    </td>
-  </tr>
-</table>
+| Program | Achievement | Reward |
+|---|---|---|
+| Cronos x402 Hackathon | Winner | 3,000 USDC |
+| Polkadot Hackathon | Winner | 500 USDC |
+| 2x Portaldot Hackathon S1 and S2 | Winner | 500 USDC + 800 USDT |
+| Superteam Solana Grant | Grant Recipient | 200 USDG |
+| TrendSpider Hackathon | Winner | 250 USD |
+| SERV Hackathon 02 | Winner | 500 USDC |
 
 ---
 
+## Contact
 
-## contact
-
-<table>
-<tr>
-<td>Twitter</td>
-<td><a href="https://x.com/Archuser__">https://x.com/Archuser__</a></td>
-</tr>
-<tr>
-<td>LinkedIn</td>
-<td><a href="https://www.linkedin.com/in/venkata-ramana-komari-402058316/">https://www.linkedin.com/in/venkata-ramana-komari-402058316/</a></td>
-</tr>
-<tr>
-<td>Instagram</td>
-<td><a href="https://www.instagram.com/venkatsunny56/">https://www.instagram.com/venkatsunny56/</a></td>
-</tr>
-</table>
-
+| Platform | Link |
+|---|---|
+| **Twitter / X** | [@Archuser__](https://x.com/Archuser__) |
+| **LinkedIn** | [Venkata Ramana](https://www.linkedin.com/in/venkata-ramana-komari-402058316/) |
+| **Instagram** | [@venkatsunny56](https://www.instagram.com/venkatsunny56/) |
