@@ -1,6 +1,6 @@
 # <h1 align="center">Venkata Ramana</h1>
 
-<p align="center">Web3 Developer | DevOps | AI & ML | Agentic Systems | Backend Engineering</p>
+<p align="center">Web3 Developer | DevOps | Agentic Systems </p>
 
 ---
 
